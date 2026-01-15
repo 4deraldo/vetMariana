@@ -1,0 +1,48 @@
+:root {
+  /* paleta de cores */
+  --primary: #096d3e;
+  --secundary: #84bfaa;
+  --black: #3f3f3f;
+  --white: #fff;
+  --contrast: #d7b988;
+}
+
+#root {
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  max-width: 1280px;
+  font-family: sans-serif;
+}
+
+body {
+  position: relative;
+  background-image: url(../public/background.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100dvh;
+}
+
+i {
+  font-size: 30px;
+  color: var(--primary);
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%);
+  font-size: 12px;
+  opacity: 0.6;
+}
+small {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  & a {
+    text-decoration: none;
+    color: var(--black);
+  }
+}

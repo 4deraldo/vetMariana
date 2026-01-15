@@ -1,0 +1,32 @@
+img {
+  width: 300px;
+}
+
+h1 {
+  font-family: 'Rouge Script', cursive;
+  color: var(--black);
+  font-size: 50px;
+  margin: 0 auto;
+}
+
+h2 {
+  color: var(--primary);
+  font-size: 24px;
+}
+
+#container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.container {
+  position: relative;
+  background-color: var(--white);
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.144);
+  max-height: 700px;
+  max-width: 100dvh;
+  padding: 30px;
+  border-radius: 20px;
+  margin: auto;
+}

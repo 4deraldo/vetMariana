@@ -1,0 +1,57 @@
+.boxContacts {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+
+  width: 40px;
+  height: 40px;
+
+  gap: 30;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.boxContacts:hover,
+.boxContacts:active {
+  background-color: var(--secundary);
+  transform: scale(1.1);
+  border-radius: 50px;
+
+  & i {
+    color: var(--contrast);
+  }
+}
+.boxContacts i {
+  font-size: 40px;
+  transition: color 0.3s ease;
+}
+
+/* WhatsApp */
+.whatsapp i {
+  color: #25d366;
+}
+
+/* Instagram com gradiente */
+.instagram i {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fdf497 5%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* LinkedIn */
+.linkedin i {
+  color: #0a66c2;
+}
+
+.instagram:hover i {
+  -webkit-text-fill-color: var(--contrast);
+  background: none;
+}
